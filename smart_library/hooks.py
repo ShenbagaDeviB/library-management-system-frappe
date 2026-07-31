@@ -4,6 +4,19 @@ app_publisher = "Shen"
 app_description = "This is a smart library done using frappe framework"
 app_email = "shenbagadevi3306@gmail.com"
 app_license = "mit"
+app_include_js = "custom_desk.bundle.js"
+doc_events = {
+    "ToDo": {
+        "validate": "smart_library.api.api.custom_logic"
+    }
+}
+
+#Fixtures
+
+fixtures = [
+   "Custom Field",
+   "Property Setter"
+]
 
 # Apps
 # ------------------
@@ -255,4 +268,6 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+
+
 
