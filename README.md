@@ -1,40 +1,71 @@
-### Smart Library
+# Smart Library Management System
 
-This is a smart library done using frappe framework
+## Overview
 
-### Installation
+Smart Library Management System is a comprehensive library management application developed using the Frappe Framework. It is designed to simplify and streamline library operations by providing an efficient platform for managing books, members, authors, publishers, reservations, book issuance, returns, fines, and library settings. The project demonstrates the implementation of real-world business workflows using Frappe DocTypes, Controllers, Client Scripts, Server Scripts, Hooks, and Fixtures.
 
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
+## Features
 
-```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch HEAD
-bench install-app smart_library
+- 📚 Library Book Management
+- 👤 Library Member Management
+- ✍️ Author Management
+- 🏢 Publisher Management
+- 🏷️ Book Categories and Tags
+- 📖 Book Reservation System
+- 🔄 Book Issue and Return Management
+- 💰 Library Fine Management
+- ⚙️ Smart Library Settings
+- 🔗 Custom API and Event Hooks
+- 📝 Client Scripts and Server Scripts
+- 🧩 Controller Lifecycle Implementation
+- 📦 Custom Fields and Property Setters (Fixtures)
+
+## Technology Stack
+
+- **Framework:** Frappe Framework
+- **Backend:** Python
+- **Frontend:** JavaScript
+- **Database:** MariaDB
+- **Package Manager:** Bench
+- **Version Control:** Git & GitHub
+
+## Project Structure
+
+```text
+smart_library/
+├── api/                  # Custom API functions
+├── events/               # Event handlers
+├── fixtures/             # Exported Custom Fields and Property Setters
+├── public/               # JavaScript and static assets
+├── smart_library/
+│   └── doctype/          # Custom DocTypes
+├── templates/            # HTML templates
+└── hooks.py              # Frappe hooks configuration
 ```
 
-### Contributing
+## Installation
 
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
+1. Navigate to your Frappe Bench.
 
 ```bash
-cd apps/smart_library
-pre-commit install
+cd ~/frappe-bench
 ```
 
-Pre-commit is configured to use the following tools for checking and formatting your code:
+2. Get the application.
 
-- ruff
-- eslint
-- prettier
-- pyupgrade
-### CI
+```bash
+bench get-app https://github.com/ShenbagaDeviB/library-management-system-frappe.git
+```
 
-This app can use GitHub Actions for CI. The following workflows are configured:
+3. Install the app on your site.
 
-- CI: Installs this app and runs unit tests on every push to `develop` branch.
-- Linters: Runs [Frappe Semgrep Rules](https://github.com/frappe/semgrep-rules) and [pip-audit](https://pypi.org/project/pip-audit/) on every pull request.
+```bash
+bench --site library.local install-app smart_library
+```
 
+4. Run the bench.
 
-### License
+```bash
+bench start
+```
 
-mit
