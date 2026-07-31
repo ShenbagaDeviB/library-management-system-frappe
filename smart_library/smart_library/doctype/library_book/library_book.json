@@ -1,0 +1,242 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "field:book_title",
+ "creation": "2026-07-24 15:52:08.764238",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "library_details_tab",
+  "book_details_section",
+  "book_title",
+  "isbn",
+  "description",
+  "classification_details_section",
+  "author",
+  "authors",
+  "tags",
+  "publisher",
+  "category",
+  "publication_details_section",
+  "publication_date",
+  "language",
+  "edition",
+  "inventory_details_section",
+  "total_copies",
+  "available_copies",
+  "shelf_location",
+  "book_availability",
+  "additional_details_section",
+  "cover_image",
+  "sample_book",
+  "librarian_notes",
+  "book_weight_kg",
+  "reader_rating",
+  "tab_break_wjlf",
+  "library_rules"
+ ],
+ "fields": [
+  {
+   "fieldname": "book_details_section",
+   "fieldtype": "Section Break",
+   "label": "Book Details"
+  },
+  {
+   "fieldname": "book_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Book Title",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "isbn",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "ISBN",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description"
+  },
+  {
+   "fieldname": "classification_details_section",
+   "fieldtype": "Section Break",
+   "label": "Classification Details"
+  },
+  {
+   "fieldname": "author",
+   "fieldtype": "Link",
+   "label": "Author",
+   "options": "Book Author"
+  },
+  {
+   "fieldname": "publisher",
+   "fieldtype": "Link",
+   "label": "Publisher",
+   "options": "Book Publisher"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "label": "Category",
+   "options": "Library Book Category"
+  },
+  {
+   "fieldname": "publication_details_section",
+   "fieldtype": "Section Break",
+   "label": "Publication Details"
+  },
+  {
+   "fieldname": "publication_date",
+   "fieldtype": "Date",
+   "label": "Publication Date"
+  },
+  {
+   "fieldname": "language",
+   "fieldtype": "Select",
+   "label": "Language",
+   "options": "English\nTamil\nOther"
+  },
+  {
+   "fieldname": "edition",
+   "fieldtype": "Data",
+   "label": "Edition"
+  },
+  {
+   "fieldname": "inventory_details_section",
+   "fieldtype": "Section Break",
+   "label": "Inventory Details"
+  },
+  {
+   "fieldname": "total_copies",
+   "fieldtype": "Int",
+   "label": "Total Copies"
+  },
+  {
+   "fieldname": "available_copies",
+   "fieldtype": "Int",
+   "label": "Available Copies "
+  },
+  {
+   "fieldname": "shelf_location",
+   "fieldtype": "Data",
+   "label": "Shelf Location"
+  },
+  {
+   "fieldname": "additional_details_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Details"
+  },
+  {
+   "fieldname": "cover_image",
+   "fieldtype": "Attach Image",
+   "label": "Cover Image"
+  },
+  {
+   "fieldname": "authors",
+   "fieldtype": "Table",
+   "label": "Authors",
+   "options": "Book Author Detail"
+  },
+  {
+   "fieldname": "tags",
+   "fieldtype": "Table MultiSelect",
+   "label": "Tags",
+   "options": "Book Tag Detail"
+  },
+  {
+   "fieldname": "library_rules",
+   "fieldtype": "HTML",
+   "label": "Library Rules"
+  },
+  {
+   "fieldname": "tab_break_wjlf",
+   "fieldtype": "Tab Break",
+   "label": "List of Library Rules"
+  },
+  {
+   "fieldname": "sample_book",
+   "fieldtype": "Attach",
+   "label": "Sample Book/Summary"
+  },
+  {
+   "fieldname": "library_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Library Details"
+  },
+  {
+   "fieldname": "librarian_notes",
+   "fieldtype": "Text",
+   "label": "Librarian Notes"
+  },
+  {
+   "fieldname": "book_weight_kg",
+   "fieldtype": "Float",
+   "label": "Book Weight (kg)"
+  },
+  {
+   "fieldname": "reader_rating",
+   "fieldtype": "Rating",
+   "label": "Reader Rating"
+  },
+  {
+   "fieldname": "book_availability",
+   "fieldtype": "Read Only",
+   "label": "Book Availability"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-30 17:04:44.391335",
+ "modified_by": "Administrator",
+ "module": "Smart Library",
+ "name": "Library Book",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Library User",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Library Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
