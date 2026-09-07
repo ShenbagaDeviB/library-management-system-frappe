@@ -1,0 +1,23 @@
+<div class="table-responsive">
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Book Title</th>
+                <th>Author</th>
+                <th>Category</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <% for (var i = 0; i < data.length; i++) { %>
+                <tr>
+                    <td><%= data[i].book_title %></td>
+                    <td><%= data[i].author %></td>
+                    <td><%= data[i].category %></td>
+                    <td><%= format_money(data[i].price) %></td>
+                </tr>
+            <% } %>
+        </tbody>
+    </table>
+</div>
